@@ -1,0 +1,110 @@
+html, body{
+  min-width: auto;
+  min-height: auto;
+}
+
+body {
+  background-image: url("https://images.pexels.com/photos/33523608/pexels-photo-33523608.jpeg");
+background-size: cover;
+background-attachment: fixed;
+  background-repeat: no-repeat; 
+  background-position: center;
+  font-family: sans-serif;
+  text-shadow: 1px 1px 2px black;
+  background-color: black;
+}
+
+h1, p {
+ color:  rgb(255, 255, 255);
+ text-align: center;
+ margin-bottom: 10px
+}
+
+form {
+    background-color: rgba(50, 50, 50, 0.537) ;
+    width: 500px;
+    min-height: auto;
+    margin: auto;
+    border-radius: 15px;  
+}
+
+label {
+  display: block;
+  color: white;
+  text-shadow: 11px 11px 11px black;
+  padding: 15px 0px 10px 20px;
+}
+
+.textinput {
+  width: 200px;
+  margin-left: 15px
+}
+
+input::placeholder {
+  color: rgb(164, 164, 164);
+}
+
+hr {
+  width: 95%; 
+}
+
+.dropdown {
+  width: 200px;
+  margin-left: 15px;
+  color: rgb(164, 164, 164);
+}
+
+.radiolabel {
+  margin-top: -20px;
+}
+
+.labelcheckbox {
+  margin-top: -20px;
+}
+
+
+.submitlabel {
+  text-align: center;
+  font-family: sans-serif;
+    width: auto;
+  height: auto;
+}
+
+.submit {
+  background-color: green;
+  font-family: sans-serif;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer; 
+  border-radius: 5px;  
+  transition: transform 0.3s ease; 
+
+}
+
+.submit:hover {
+  transform: scale(1.1);
+}
+
+textarea {
+  margin: auto 2%;
+width: 95%;
+   border-radius: 5px;  
+  height: 120px;
+  resize: vertical;
+
+}
+
+@media screen and (max-width:1000px) {
+ form {
+   width: auto;
+ }
+}
+
+@media screen and (max-width:600px) {
+ form {
+   width: auto;
+ }
+
+
+}

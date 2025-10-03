@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  </head>
+
+  <body>
+  <h1 id="title">Survey Form</h1>
+
+  <p id="description">Thank you for being willing to help our service!</p>
+
+  <form id="survey-form">
+
+  <label for="name" id="name-label">Your Name</label>
+<input type="text" id="name" placeholder="Name" required class="textinput">
+
+
+  <label for="email" id="email-label">Your Email</label>
+   <input type="email" id="email" required placeholder="123qwe@gmail.com" class="textinput">
+
+
+  <label for="number" id="number-label"> Your Age
+  </label>
+   <input type="number" id="number" min="16" max="120" placeholder="16-120" class="textinput">
+
+<hr>
+
+  <label for="dropdown">Who are you now?
+  </label>
+  <select id="dropdown" class="dropdown">
+    <option value="0">(Select One)</option>
+    <option value="1">Student</option>
+    <option value="2">Worker</option>
+    <option value="3">Other</option>
+   </select>
+
+<hr>
+
+  <label>Would you recommend our platform to others?</label>
+  <label class="radiolabel">
+      <input type="radio" name="recommend" value="1" checked class="radioinput">Yes!
+      </label> <label class="radiolabel">
+    <input type="radio" name="recommend" value="2"class="radioinput">Maybe
+    </label> <label class="radiolabel">
+    <input type="radio" name="recommend" value="3"class="radioinput">No.</label>
+
+<hr>
+
+  <label>What needs to be improved?
+  </label>
+
+   <label for="support" class="labelcheckbox"> <input type="checkbox" value="support" id="support">Support</label>
+  <label for="forum" class="labelcheckbox">  <input type="checkbox" value="forum" id="forum">Forum</label>
+  <label for="frontend" class="labelcheckbox">  <input type="checkbox" value="frontend" id="frontend">Frontend</label>
+  <label for="video" class="labelcheckbox">  <input type="checkbox" value="video" id="video">Video</label>
+
+<hr>
+  
+  <label> Add your comment!
+    </label>
+   <textarea placeholder="Write your thought here!"></textarea>
+ 
+ <label class="submitlabel">
+    <input id="submit" type="submit" class="submit" value="Submit"></label>
+  </form>
+  </body>
+</html>
